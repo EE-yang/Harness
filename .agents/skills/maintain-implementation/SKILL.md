@@ -32,12 +32,16 @@ conversion or assumption needed for reuse.
 
 ## 3. Decide what merits a row
 
-Prefer an existing, independently callable entry point with a clear
-purpose and likely reuse beyond a single run. A module with several
-helpers may offer one public capability. A reusable script can qualify.
-Keep private helpers, scratch calculations, one-off plots, and scripts
-tied to one experiment out of the index. A study can still link its
-own run script under **Related implementation**.
+Index an existing, independently callable entry point when its scientific
+purpose makes reuse across studies likely. A module with several helpers
+may offer one public capability. A reusable script can qualify. Keep
+private helpers, scratch calculations, and one-off plots out of the index.
+
+Running a study-specific script repeatedly or linking it from several
+aspects does not by itself justify a row. Describe its role under
+[Related implementation](../maintain-problem/SKILL.md#link-related-implementation)
+where it is used. When another study uses an indexed capability, reuse
+the existing row and keep the study's details in its own records.
 
 If a requested interface is missing or ambiguous, report what is missing
 or which candidates conflict. Never create code or reorganize files just
@@ -73,6 +77,9 @@ interfaces, such as call order or choosing among methods.
    steps, validations, or findings that depend on the implementation.
    Identify affected versions, actions that need repeating, and which
    earlier results remain comparable. State any gaps in coverage.
+   After a move or rename, repair affected current links and symbol names
+   within scope. An internal refactor needs no documentation edits if
+   existing references and descriptions remain accurate.
 3. Propose the smallest useful recheck. Preserve the original code revision,
    configuration, and evidence for historical runs. A current source link
    cannot identify the code that produced a past result.

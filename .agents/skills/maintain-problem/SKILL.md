@@ -82,24 +82,30 @@ record only within the requested scope.
 
 ### Link related implementation
 
-Use **Related implementation** only for existing code with a clear role.
-Check `docs/IMPLEMENTATION.md` and the source. Link directly to stable files
-and name the relevant symbols. Explain their role briefly and leave the
-interface details in the code.
+Start with the most specific record where existing code has a clear role.
+**Related implementation** is optional in both problems and aspects.
+Repeat an implementation link only when it serves a distinct purpose in
+each record. Never copy links into a parent or the index for completeness.
 
-- For a problem, link the overall module or execution entry point. For an
-  aspect, link the specific computation and any checks of its equations
-  or steps. Avoid repeating a list of low-level links in the parent.
-- Resolve links from the document containing them. A repository path
-  `libs/example.py` becomes `../../libs/example.py` in a problem
-  and `../../../libs/example.py` in an aspect.
-- For historical findings, cite the run or validation record with the
-  relevant code revision and configuration. Keep current code links
-  separate from evidence of what ran and which checks passed.
-- If an implementation merits reuse across studies, suggest a row via
-  [maintain-implementation](../maintain-implementation/SKILL.md). Update
-  the software index only when in scope. A local script can be linked
-  here without a project-wide entry.
+- **Aspect** — Link the calculation or test and identify the equation or
+  step it implements or checks. Keep agreed actions in **Implementation steps**.
+- **Problem** — Link an entry point that helps readers understand or run
+  the overall method, such as a shared solver or study script. Omit the
+  section if it would only repeat the aspects' links.
+- **Software index** — Check `docs/IMPLEMENTATION.md` first. If a capability
+  merits reuse across studies and is missing, propose a row via
+  [maintain-implementation](../maintain-implementation/SKILL.md).
+  Update the index only when in scope.
+
+Verify the source and link directly to stable files. Name the relevant
+symbols, describe their role briefly, and leave interface details in the
+code. Resolve links from the document containing them. A repository path
+`libs/example.py` becomes `../../libs/example.py` in a problem
+and `../../../libs/example.py` in an aspect.
+
+For historical findings, cite the run or validation record with the
+relevant code revision and configuration. Keep current code links
+separate from evidence of what ran and which checks passed.
 
 ## 3. Locate or create a research aspect
 

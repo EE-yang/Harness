@@ -44,10 +44,11 @@ Plan linked changes together. Reuse matching entries and leave correct
 records untouched.
 
 - [maintain-problem](../maintain-problem/SKILL.md) owns problems and their
-  aspects. For local progress, update only the relevant aspect's steps,
-  validation, and evidence. A completed check may have failed. Edit the
-  parent only if its index or problem-wide content also changes. Link to
-  local evidence and keep step lists in the aspect files.
+  aspects. Keep local steps, validation, evidence, and
+  [implementation links](../maintain-problem/SKILL.md#link-related-implementation)
+  in the relevant aspect. A completed check may have failed. Edit the
+  parent only if its aspect index or problem-wide content also changes.
+  Link to local evidence and keep step lists in the aspect files.
 - [maintain-project](../maintain-project/SKILL.md) owns shared definitions,
   facts, constraints, and assumptions. Trace affected uses and revisit only
   the dependent steps and interpretations. Keep local observations local
@@ -73,8 +74,13 @@ Continue independent authorized updates.
 Run the relevant skills' checks on the proposed or edited records. Verify
 IDs, two-way links, anchors, evidence for actions and outcomes, and any
 prerequisites recorded with the affected steps. Preserve failed
-checks and prior results when work must be repeated. Check that applying
-the same evidence again would add no duplicate rows, steps, or findings.
+checks and prior results when work must be repeated.
+
+Check affected records for missing or stale implementation links. Judge
+duplication by the role each link explains. For example, the index can
+link a test as a check of a reusable capability while an aspect explains
+which equation it checks. The parent needs no matching link. Verify that
+repeating the sync would add no duplicate links, rows, steps, or findings.
 
 Inspect the final diff, Git status, and contents of new files. Summarize
 the changes or proposals, the checks performed, and any evidence gaps or

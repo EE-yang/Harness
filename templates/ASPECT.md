@@ -61,6 +61,6 @@ evidence and limits on interpretation>
 
 ## Related implementation
 
-<Links to the functions, classes, modules, or tests that implement or
-check this aspect's equations and steps, with each link's role>
+<Links to existing functions, classes, modules, or tests. For each,
+name the equation or step it implements or checks in this aspect.>
 ```

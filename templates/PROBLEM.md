@@ -88,6 +88,7 @@ conditions for revisiting them>
 
 ## Related implementation
 
-<Links to existing modules, public interfaces, or execution scripts that
-support the overall problem, with a brief description of each role>
+<Links to existing modules, public interfaces, or run scripts and their
+roles in the overall method. Omit this section if it would only repeat
+the calculations and tests linked from individual aspects.>
 ```

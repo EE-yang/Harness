@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-19 — Clarify when to link implementations across research records
+
+- Keep calculation and test links in aspects and reserve problem links for the overall method.
+- Index each reusable capability once and check for duplicate links by purpose during sync.
+- Verify 28 local links, including 9 heading references, in the updated templates and skills.
+
 ## 2026-12-19 — Keep implementation step numbers visible in Markdown task lists
 
 - Place step numbers after checkboxes in the aspect template and workflow examples.

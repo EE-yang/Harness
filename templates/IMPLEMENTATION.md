@@ -1,8 +1,9 @@
 # Implementation index template
 
 `docs/IMPLEMENTATION.md` groups reusable software by scientific purpose.
-Each row describes one capability. The source and its docstrings define
-the interface, including arguments, units, assumptions, and limitations.
+Each capability has one row, even when several studies use it. The source
+and its docstrings define the interface, including arguments, units,
+assumptions, and limitations.
 
 ## Core structure
 
@@ -31,6 +32,6 @@ Each category is an optional section with a four-column table.
   or validation record, or `—` when no reference is available. A test link
   identifies a check. Its outcome belongs in the supporting record.
 
-Relative paths in the index start from `docs/`. The
-[problem](PROBLEM.md) and [aspect](ASPECT.md) records describe how the
-implementation contributes to a particular study.
+Relative paths in the index start from `docs/`. Study-specific uses belong
+under **Related implementation** in the relevant [problem](PROBLEM.md)
+or [aspect](ASPECT.md). A local script can appear there without an index row.
