@@ -24,12 +24,14 @@ The parent holds the overall question, shared definitions, approach, and
 evaluation. References from A01 can point to `../P01.md#problem-formulation`
 or a [project premise](PROJECT.md) such as `[H01](../../PROJECT.md#h01)`.
 
-**Implementation steps** track this aspect's actions in order. A step can
-link to another aspect and state what it needs from that work. `[ ]` means
-pending, unconfirmed, or due for repetition under the current conditions.
-`[x]` means the action was performed. **Validation** defines the expected
-result. **Findings and evidence** records the actual outcome, including
-failed or inconclusive checks.
+Under **Implementation steps**, replace the sample actions below with the
+agreed steps for this aspect in order. A step can link to another aspect
+and state what it needs from that work.
+
+`[ ]` means the action is pending, unconfirmed, or needs repeating under
+the current conditions. `[x]` means the action was performed. **Validation**
+defines the expected result. **Findings and evidence** records the actual
+outcome, including failed or inconclusive checks.
 
 ```markdown
 ## Objective
@@ -43,9 +45,9 @@ and approximations>
 
 ## Implementation steps
 
-1. [ ] <Prepare the inputs and map them to mathematical symbols>
-2. [ ] <Perform the calculation with the specified numerical conventions>
-3. [ ] <Record outputs and handle undefined cases>
+- [ ] **1.** Prepare the inputs and map them to mathematical symbols.
+- [ ] **2.** Perform the calculation with the specified numerical conventions.
+- [ ] **3.** Record outputs and handle undefined cases.
 
 ## Validation
 

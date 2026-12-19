@@ -336,8 +336,8 @@ How does changing the solver tolerance affect the error plateau on fine grids?
 
 ## Implementation steps
 
-1. [ ] Check the solver logs for both tolerances at N = 256 and 512.
-   Record the actual residuals and stopping reasons.
+- [ ] **1.** Check the solver logs for both tolerances at N = 256 and 512.
+  Record the actual residuals and stopping reasons.
 ```
 
 Aspect IDs are unique within a subproblem. P02 can have its own A01.
@@ -378,10 +378,10 @@ adjacent grid pair as invalid and explain why. Preserve the original pairs.
 
 ## Implementation steps
 
-1. [x] Calculate the observed orders by hand for the first and last grid
-   pairs in the first set of teaching data. Record the counts and results.
-2. [ ] Test the implementation with a quadratic power law and shuffled inputs.
-   Record the grid pairs and observed orders it returns.
+- [x] **1.** Calculate the observed orders by hand for the first and last
+  grid pairs in the first set of teaching data. Record the counts and results.
+- [ ] **2.** Test the implementation with a quadratic power law and shuffled
+  inputs. Record the grid pairs and observed orders it returns.
 
 ## Validation
 
@@ -405,8 +405,9 @@ conditions. If a check stops partway through, you can record partial
 results. When conditions change, reopen only affected steps and preserve
 the earlier results and the conditions under which they apply.
 
-Some Markdown viewers render checkboxes in numbered lists as plain text.
-Edit `1. [ ]` to `1. [x]` in the source to keep the number and completion mark.
+Some Markdown viewers hide list numbers when they display checkboxes.
+Put the number in the task text so it stays visible. To mark a step as
+done, change `- [ ] **1.**` to `- [x] **1.**`.
 
 ## Update related records with sync-research
 
@@ -431,11 +432,11 @@ After the update, A01 has two completed steps and one new pending step.
 ```markdown
 ## Implementation steps
 
-1. [x] Calculate the observed orders by hand for the first and last grid
-   pairs in the first set of teaching data. Record the counts and results.
-2. [x] Test the implementation with a quadratic power law and shuffled inputs.
-   Record the grid pairs and observed orders it returns.
-3. [ ] Check the direction of the error ratio.
+- [x] **1.** Calculate the observed orders by hand for the first and last
+  grid pairs in the first set of teaching data. Record the counts and results.
+- [x] **2.** Test the implementation with a quadratic power law and shuffled
+  inputs. Record the grid pairs and observed orders it returns.
+- [ ] **3.** Check the direction of the error ratio.
 ```
 
 Keep the expected value of 2 under `Validation`. In A01's

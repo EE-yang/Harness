@@ -150,10 +150,12 @@ overview, summarize the linked steps in chat.
 - If a step must wait for another aspect, link the prerequisite from
   the waiting step and state the condition for proceeding. Leave
   independent work in other aspects untouched.
-- Write numbered actions such as `1. [ ] Run the reference case`. Add or
-  revise steps as the work develops. Preserve completed work and unrelated
-  plans when reordering. Keep inputs, conventions, and outputs with the
-  action so the calculation remains reproducible.
+- Put the step number after the checkbox, as in
+  `- [ ] **1.** Run the reference case`. Add or revise steps as the work
+  develops. When reordering steps, update the numbers and any references
+  to them. Preserve completed work and unrelated plans. Keep inputs,
+  conventions, and outputs with the action so the calculation remains
+  reproducible.
 - Match the action and conditions to a record, observed result, or explicit
   user report before marking `[x]`. A plan, a test file, or an interrupted
   attempt alone leaves the step open. Keep a partial result with its limits.
