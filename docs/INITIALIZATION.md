@@ -9,10 +9,11 @@ changes only in this workspace. Preserve existing files and flag conflicts.
    skills, and subagents. Identify the local agent's supported paths,
    formats, and invocation conventions.
 2. Copy the templates, workflow guide, and supporting files. Set up project
-   instructions, skills, and subagents using the local agent's conventions
-   and verified environment settings. Preserve research safeguards and
-   keep reviewers read-only. Write a short project README with links to
-   the local records and guide.
+   instructions, skills, and subagents using the local agent's conventions.
+   Preserve research safeguards and keep reviewers read-only. Write a short
+   project README with links to the local records and guide. Record any
+   supplied requirements, setup steps, and commands for running code and
+   tests. If no environment is specified, continue without choosing one.
 3. You are authorized to create `ROADMAP.md` and `docs/PROJECT.md` from
    their core templates. Link each file to the other. Use the supplied
    research question and objective, leaving either as `TBD` if unknown.

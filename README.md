@@ -67,10 +67,17 @@ Both prompts use the [`main` branch on GitHub](https://github.com/EE-yang/Harnes
 To use a local copy instead, replace the URL with the path to the matching
 file in `docs/` and include the Harness root directory in your message.
 
+## Development environment
+
+The Markdown workflow requires no specific runtime or additional packages.
+If your project includes code, document its runtime, dependencies, setup
+steps, and commands for running code and tests in the project README
+or link to an existing setup guide.
+
 ## Using the workflow
 
-Open the repository root in Codex. The Markdown workflow needs no additional
-packages. You can also follow the linked templates and skills manually.
+Open the repository root in Codex or follow the linked templates and skills
+manually.
 
 You can use [`$grill-me`](.agents/skills/grill-me/SKILL.md) to explore an
 idea before assigning a problem ID. It runs only on explicit request.
@@ -110,8 +117,6 @@ register reusable entry points and `$maintain-problem` to explain their
 role under **Related implementation** in a problem or aspect.
 
 Keep experiment notes in `docs/` and research outputs in `results/` as needed.
-For Python work and tests, use `conda run -n Opt <command>` with the project's
-existing Conda environment.
 
 ## Independent review
 

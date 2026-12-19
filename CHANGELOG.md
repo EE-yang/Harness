@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-19 — Let each research project define its development environment
+
+- Use the project's README or setup guide for runtime and test instructions.
+- Allow initialization without a runtime and preserve existing commands during migration.
+- Verify all 28 local README links and check for references to the former environment.
+
 ## 2026-12-19 — Clarify when to link implementations across research records
 
 - Keep calculation and test links in aspects and reserve problem links for the overall method.

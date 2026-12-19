@@ -7,10 +7,13 @@ this project. Back up affected files before editing.
 
 1. Compare both projects' instructions, README, workflow guide, templates,
    skills, and subagents. Identify the local agent's native paths, formats,
-   and invocation conventions.
+   and invocation conventions. Review the project's setup documentation
+   and configuration.
 2. Merge the Harness updates using those conventions. Preserve local rules,
    extensions, and permission boundaries. Adapt paths, examples, and links.
-   Report unsupported features.
+   Keep the project's environment requirements and commands for running
+   code and tests. Document them in the README or link to the existing
+   setup guide. Flag conflicting instructions and unsupported features.
 3. Migrate the roadmap, project context, problems, aspects, and implementation
    index using the reference templates and skills. Structural edits to
    `ROADMAP.md` are authorized. Preserve IDs and link each aspect's file

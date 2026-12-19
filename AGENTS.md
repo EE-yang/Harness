@@ -16,9 +16,14 @@ Scope and research decisions
   outcomes. Label analyses prompted by the results as exploratory. Preserve negative
   and contradictory findings.
 Environment and files
-- Run Python, tests, and environment-dependent commands with conda run -n Opt <command>.
-  Run Git and ordinary file inspection directly. If Opt is unavailable, report
-  blocked checks and continue independent work without switching environments.
+- Run Git and ordinary file inspection directly. For code, tests, and other
+  environment-dependent commands, use the environment and commands specified
+  in the project's README.md or the setup guide it links to.
+- If no environment is specified, check the project configuration and available
+  environments. Ask for clarification if the choice remains unclear and could
+  affect correctness.
+- If a required environment or dependency is unavailable, report blocked
+  checks and continue independent work without switching environments.
 - Use existing dependencies. Do not create, replace, or modify environments or
   install, upgrade, or remove dependencies without an explicit user request.
 - Treat everything under data/ and all original or reference datasets as read-only
