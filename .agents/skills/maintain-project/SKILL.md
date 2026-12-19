@@ -5,26 +5,22 @@ description: Create, review, or update shared research context in docs/PROJECT.m
 
 # Maintain project context
 
-Read [AGENTS.md](../../../AGENTS.md) for permissions and the
+Work from the project root. Follow [AGENTS.md](../../../AGENTS.md) and use the
 [project template](../../../templates/PROJECT.md) for structure and meanings.
-Work from the repository root.
 
 ## 1. Establish the scope
 
 - Read the main question in `ROADMAP.md`, the existing `docs/PROJECT.md` if
   present, and the sources relevant to the request. Identify which premises
   apply to the project and which belong to a single problem or aspect.
-- For a review, proposal, or impact assessment alone, leave files unchanged.
-  Report findings and exact suggested edits. For an update, inspect Git
-  status and staged and unstaged diffs first. Preserve unrelated work.
+- For a review, proposal, or impact assessment, report findings and exact
+  suggested edits.
 - To initialize a missing record, use the template's
   [core structure](../../../templates/PROJECT.md#core-structure). Keep the
   objective unresolved until known. Expand on the roadmap question without
   redefining it. Flag discrepancies for resolution.
-- Edit only the requested material. Changing scope, adopting or dropping
-  methods, changing priorities, redefining a target or evaluation protocol,
-  and revising conclusions require explicit authorization.
-  Propose any needed index change separately through
+- Keep updates within the requested scope and follow the research decision
+  rules in AGENTS.md. Propose any needed index change separately through
   [maintain-roadmap](../maintain-roadmap/SKILL.md).
 
 ## 2. Choose the relevant sections
@@ -97,6 +93,4 @@ premise, scope, and source link in `docs/PROJECT.md`.
 Check that the objective agrees with the main question, each cited ID
 resolves to one entry of the intended kind, and relative links and sources
 resolve from the citing document. Check for duplicate or dangling references
-after moves. Inspect the final diff and Git status, including the full text
-of untracked documents. Report changes, checks, remaining evidence gaps,
-and decisions requiring review.
+after moves. Report remaining evidence gaps and decisions requiring review.

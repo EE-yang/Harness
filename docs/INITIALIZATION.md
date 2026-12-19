@@ -1,30 +1,34 @@
 # Initialize a new research project with Harness
 
-Set up the current workspace as a new research project. Read Harness
-directly from <https://github.com/EE-yang/Harness/tree/main> unless I
-provide a local Harness directory. Treat the source as read-only. Make
-changes only in this workspace. Preserve existing files and flag conflicts.
+Set up a new research project. Make changes only in the current workspace.
+Preserve existing files and flag conflicts. Git and native agent integrations
+are optional.
 
-1. Review the Harness instructions, README, workflow guide, templates,
-   skills, and subagents. Identify the local agent's supported paths,
-   formats, and invocation conventions.
-2. Copy the templates, workflow guide, and supporting files. Set up project
-   instructions, skills, and subagents using the local agent's conventions.
-   Preserve research safeguards and keep reviewers read-only. Write a short
-   project README with links to the local records and guide. Record any
-   supplied requirements, setup steps, and commands for running code and
-   tests. If no environment is specified, continue without choosing one.
-3. You are authorized to create `ROADMAP.md` and `docs/PROJECT.md` from
-   their core templates. Link each file to the other. Use the supplied
-   research question and objective, leaving either as `TBD` if unknown.
-   Start with an empty subproblem table, an empty `docs/problems/` directory,
-   and only the title in `docs/IMPLEMENTATION.md`. Keep teaching examples
-   out of research records.
-4. Check local links and consistency using the `sync-research` guidelines.
-   Verify skill and subagent discovery where supported. Fix issues in scope.
+Use the Harness source and revision I specify. Otherwise use the local
+copy or repository and revision that supplied this guide. Only if no
+source is known, use <https://github.com/EE-yang/Harness/tree/main>.
+Keep the source read-only and use the same revision throughout. If the
+selected source is unavailable, report the blocker without switching.
 
-Do not invent research decisions or results, run experiments, change the
+1. Copy `AGENTS.md`, `templates/`, and the Markdown skill guides
+   (`.agents/skills/*/SKILL.md`). They work as plain text. Add client
+   metadata and read-only reviewer definitions only when requested and
+   supported. Adapt paths and links together for the target client.
+2. Create `ROADMAP.md` and `docs/PROJECT.md` from their core templates.
+   Link them to each other. Use the supplied question and objective,
+   leaving either as `TBD` if unknown. Start with an empty subproblem table.
+   Defer `docs/problems/` until the first problem document and
+   `docs/IMPLEMENTATION.md` until the first reusable software entry.
+3. Write a short README linking the local records. Include any supplied
+   setup, run, and test instructions. If no environment is specified,
+   continue without choosing one. Only copy `docs/WORKFLOW.md` and its
+   figures on request. Keep teaching examples out of research records.
+4. Follow `sync-research` to check consistency and local links. Link only
+   to files that exist. Verify discovery of enabled integrations where
+   possible. Fix issues in scope.
+
+Do not invent findings or decisions, run experiments, change the
 environment, initialize Git, commit, or push.
 
-Proceed autonomously. Summarize the files created, local path mappings,
-checks performed, unsupported features, and any unresolved issues.
+Summarize the source and revision used, files created, path mappings,
+checks performed, and any limitations or unresolved issues.

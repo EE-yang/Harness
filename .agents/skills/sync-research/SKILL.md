@@ -5,7 +5,7 @@ description: Review consistency or synchronize research records after a discussi
 
 # Synchronize research records
 
-Work from the repository root. Follow [AGENTS.md](../../../AGENTS.md) and
+Work from the project root. Follow [AGENTS.md](../../../AGENTS.md) and
 the relevant maintenance skills. Coordinate one set of changes across the
 affected records. Keep the summary in chat.
 
@@ -20,9 +20,8 @@ affected records. Keep the summary in chat.
   given. Never infer a change in priorities, scope, method, target, evaluation
   protocol, documented conclusion, or closure from progress alone. These
   decisions require explicit authorization even during a project-wide sync.
-- A documentation sync alone leaves code, data, experiments, and Git history
-  untouched. Inspect Git status and staged and unstaged diffs before editing.
-  Preserve unrelated work, including edits in the same file.
+- A documentation sync alone leaves code, data, experiments, and version
+  history untouched.
 
 ## 2. Identify what actually changed
 
@@ -82,6 +81,5 @@ link a test as a check of a reusable capability while an aspect explains
 which equation it checks. The parent needs no matching link. Verify that
 repeating the sync would add no duplicate links, rows, steps, or findings.
 
-Inspect the final diff, Git status, and contents of new files. Summarize
-the changes or proposals, the checks performed, and any evidence gaps or
-decisions still needed. If nothing needs updating, say so.
+Flag evidence gaps and decisions still needed. If nothing needs updating,
+say so.

@@ -5,17 +5,16 @@ description: Discover reusable research code, assess interface changes, or creat
 
 # Maintain research implementations
 
-Work from the repository root. Read [AGENTS.md](../../../AGENTS.md) for
-permissions and the [implementation template](../../../templates/IMPLEMENTATION.md)
-for structure and field meanings.
+Work from the project root. Follow [AGENTS.md](../../../AGENTS.md) and use
+the [implementation template](../../../templates/IMPLEMENTATION.md) for
+structure and field meanings.
 
 ## 1. Identify the request
 
-- For discovery, review, or impact assessment alone, leave files unchanged.
-  Report suitable interfaces, gaps, and any exact proposed edits.
-- For an update, inspect Git status and staged and unstaged diffs first.
-  Preserve unrelated work. An index update alone leaves code, tests,
-  research records, and the roadmap unchanged.
+- For discovery, review, or impact assessment alone, report suitable
+  interfaces, gaps, and exact proposed edits without changing files.
+- An index update alone leaves code, tests, research records, and the
+  roadmap unchanged.
 
 ## 2. Discover existing implementations
 
@@ -49,8 +48,9 @@ to populate the table.
 
 ## 4. Maintain the index
 
-- For a new index, use the [core structure](../../../templates/IMPLEMENTATION.md#core-structure).
-  Add a category only for a real entry. Reuse existing categories.
+- Create `docs/IMPLEMENTATION.md` when adding the first reusable capability.
+  Start with the [core structure](../../../templates/IMPLEMENTATION.md#core-structure).
+  Reuse existing categories and add one only when needed for an entry.
 - Match by operation and public entry point before adding a row. Update
   an existing row in place, including after a confirmed rename. Leave a
   correct row unchanged on repeated requests.
@@ -64,10 +64,11 @@ to populate the table.
 
 ## 5. Check interface documentation
 
-Compare the signature, docstring, implementation, and examples with the
-intended use. Flag mismatches or missing assumptions. Keep details beside
-the code. Suggest a module README only when readers need guidance across
-interfaces, such as call order or choosing among methods.
+Compare the public interface, implementation, documentation, and examples
+with the intended use. Flag mismatches or missing assumptions. Follow the
+project's conventions for documenting interfaces, such as API references,
+source comments, or command help. Suggest a module README only when readers
+need guidance across interfaces, such as call order or choosing among methods.
 
 ## 6. Assess the impact of changes
 
@@ -80,7 +81,7 @@ interfaces, such as call order or choosing among methods.
    After a move or rename, repair affected current links and symbol names
    within scope. An internal refactor needs no documentation edits if
    existing references and descriptions remain accurate.
-3. Propose the smallest useful recheck. Preserve the original code revision,
+3. Propose the smallest useful recheck. Preserve the original code version,
    configuration, and evidence for historical runs. A current source link
    cannot identify the code that produced a past result.
 4. Coordinate authorized research edits through
@@ -96,6 +97,4 @@ named symbol or command exists at its destination. Check that validation
 links cover the intended operation. When testing is in scope, run the
 smallest relevant checks under the project environment rules.
 
-Inspect the final diff and Git status. For an untracked index compare its
-full contents before and after. Report edits or proposals, checks actually
-run, remaining uncertainties, and any affected records awaiting review.
+Report any uncertainties about reuse and affected records awaiting review.

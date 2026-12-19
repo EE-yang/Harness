@@ -5,10 +5,9 @@ description: Create, review, or update a research problem and its separate aspec
 
 # Maintain a subproblem
 
-Read [AGENTS.md](../../../AGENTS.md) for permissions and the
-[problem template](../../../templates/PROBLEM.md) for document structure
-and field meanings. Work from the repository root. For a review or proposal,
-leave files unchanged and give the exact suggested edits.
+Work from the project root. Follow [AGENTS.md](../../../AGENTS.md) and use
+the [problem template](../../../templates/PROBLEM.md) for structure and
+field meanings. For a review or proposal, give the exact suggested edits.
 
 ## 1. Locate the problem
 
@@ -22,8 +21,8 @@ is authorized, propose the exact roadmap row or title link separately.
 
 ## 2. Keep the document proportional to the work
 
-Inspect Git status and staged and unstaged diffs before editing. For a new
-`docs/problems/<ID>.md`, create the directory if needed and copy the
+Create `docs/problems/` when writing the first problem document. For each
+new `docs/problems/<ID>.md`, start with the
 [core structure](../../../templates/PROBLEM.md#core-structure). Match the ID
 and title to the roadmap or planned row. Keep the return link and include
 the question if known. **Question or task** alone can describe the study
@@ -33,9 +32,8 @@ For problems and aspects, omit prompts and unused sections or fields.
 Use `TBD` only for deliberately unresolved values. Keep overall status,
 priorities, and dependencies between subproblems in the roadmap.
 
-For existing documents, edit only the requested material. Preserve unrelated
-text and reuse existing findings and citations on repeated requests. A
-template change alone does not authorize reformatting existing documents.
+Reuse existing findings and citations on repeated requests. A template
+change alone does not authorize reformatting existing documents.
 
 ### When to add problem sections
 
@@ -92,19 +90,19 @@ each record. Never copy links into a parent or the index for completeness.
 - **Problem** — Link an entry point that helps readers understand or run
   the overall method, such as a shared solver or study script. Omit the
   section if it would only repeat the aspects' links.
-- **Software index** — Check `docs/IMPLEMENTATION.md` first. If a capability
-  merits reuse across studies and is missing, propose a row via
+- **Software index** — Check `docs/IMPLEMENTATION.md` if present. If a
+  capability merits reuse across studies and is missing, propose a row via
   [maintain-implementation](../maintain-implementation/SKILL.md).
   Update the index only when in scope.
 
 Verify the source and link directly to stable files. Name the relevant
 symbols, describe their role briefly, and leave interface details in the
-code. Resolve links from the document containing them. A repository path
-`libs/example.py` becomes `../../libs/example.py` in a problem
-and `../../../libs/example.py` in an aspect.
+code or its documentation. Resolve links from the document containing them.
+For example, if the source is `libs/example.py`, use `../../libs/example.py`
+in a problem and `../../../libs/example.py` in an aspect.
 
 For historical findings, cite the run or validation record with the
-relevant code revision and configuration. Keep current code links
+relevant code version and configuration. Keep current code links
 separate from evidence of what ran and which checks passed.
 
 ## 3. Locate or create a research aspect
@@ -174,21 +172,24 @@ overview, summarize the linked steps in chat.
 
 ### Migrate existing records when requested
 
-For a legacy inline aspect, preserve its ID, title, equations, step order,
-and evidence. Reuse an existing destination after checking for conflicts.
-Move the body into the aspect file, adjust heading levels, relative links,
-images, and incoming anchors, then replace the parent entry with its row.
-Treat old numbered procedures as instructions until execution is supported.
+Map existing material by meaning. Preserve IDs, titles, equations, decisions,
+evidence, and open questions. Check for conflicting destinations and reuse
+matching records. Retain and flag ambiguous material.
 
-Distribute former **Checkpoints** by meaning. Put problem-wide criteria in
-**Evaluation**, local checks in **Validation**, and actual outcomes with
-their original evidence. Never mechanically copy old ticks.
+- If an aspect is embedded in a problem, move its body into the aspect
+  file and link it from the parent's index.
+- If a section such as **Checkpoints** mixes criteria and results, place
+  problem-wide criteria in **Evaluation**, local checks in **Validation**,
+  and actual outcomes with their original evidence.
+- Keep agreed actions and inputs under **Implementation steps** in the
+  relevant aspect. Reuse matching steps and preserve their order. Check
+  evidence of execution before carrying over completion marks. A numbered
+  procedure alone does not establish that any step ran.
 
-In older problem notes, keep open questions with the relevant problem
-or aspect. Move agreed actions and their inputs to the relevant aspect's
-**Implementation steps**. Reuse matching steps and preserve any agreed
-order. Retain and flag ambiguous material. Remove the old heading only
-after all content and incoming links have been accounted for.
+Adjust heading levels, relative links, and images after moves. Verify the
+content at its destination and update incoming links, including anchors,
+before removing old sections. If a reference cannot be updated in scope,
+preserve its target and flag it.
 
 ## 5. Record decisions and findings
 
@@ -231,10 +232,9 @@ Verify each aspect's unique local ID, three-cell row, linked filename,
 matching heading, and return link. Check for orphan files, duplicate bodies,
 stale references, and broken anchors. Verify step numbering, prerequisites,
 and evidence for ticks and findings. Check for steps duplicated in the
-parent. Inspect the final diff and Git status. Compare untracked documents
-in full before and after editing. Read new files in full.
+parent.
 
-Report edits or proposals, checks performed, evidence gaps, and pending
-decisions. Even a fully checked list cannot close a research question.
+Report evidence gaps and pending decisions. Even a fully checked list
+cannot close a research question.
 Propose any warranted status change as an exact roadmap edit. Apply it
 through `maintain-roadmap` only with explicit authorization.

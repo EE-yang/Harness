@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-19 — Make Harness portable across project layouts and tools
+
+- Follow local directory, interface, and changelog conventions and allow versioned external evidence.
+- Centralize file checks, support work without Git, and keep setup on the chosen Harness revision.
+- Defer empty records, make tutorials and client integrations optional, and migrate legacy sections by meaning.
+- Check 106 local links and test initialization, first entries, and migration outside Git.
+
 ## 2026-12-19 — Let each research project define its development environment
 
 - Use the project's README or setup guide for runtime and test instructions.

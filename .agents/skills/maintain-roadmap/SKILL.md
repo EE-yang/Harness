@@ -5,10 +5,9 @@ description: Initialize, review, or update the research index in ROADMAP.md. Use
 
 # Maintain the research index
 
-Work from the repository root. Read [AGENTS.md](../../../AGENTS.md) for
-permissions and the [roadmap template](../../../templates/ROADMAP.md) for
-the structure and field meanings. For a question about current state,
-read `ROADMAP.md` directly.
+Work from the project root. Follow [AGENTS.md](../../../AGENTS.md) and use
+the [roadmap template](../../../templates/ROADMAP.md) for structure and
+field meanings. For a question about current state, read `ROADMAP.md` directly.
 
 ## 1. Identify the requested change
 
@@ -23,8 +22,7 @@ read `ROADMAP.md` directly.
 
 ## 2. Prepare the index
 
-Inspect Git status and staged and unstaged diffs before editing. Read the
-current table and any affected problem records. Check proposed progress
+Read the current table and any affected problem records. Check proposed progress
 against the relevant evidence. Never infer a research result, decision, or
 closure from a successful run or a fully checked list of aspect steps.
 Aspect IDs belong in the parent problem's index. Only subproblems receive
@@ -41,9 +39,8 @@ roadmap rows.
   priorities. List the relevant IDs and any explicit ordering. Never infer
   priority from an ID, row position, or `active` status.
 - Give each distinct issue one row. Reuse its ID across title changes.
-  For a new problem, choose an unused ID after checking the index and
-  `docs/problems/`. Preserve unrelated entries and escape literal pipes
-  in titles as `\|`.
+  For a new problem, check the index and any existing `docs/problems/`
+  directory before choosing an unused ID. Escape literal pipes in titles as `\|`.
 - Record supported progress and direct prerequisites only. Use `—` for
   confirmed absence of dependencies and `TBD` for deliberately unresolved
   status or dependencies. Never guess to complete a row. Only subproblem
@@ -63,11 +60,9 @@ Check the proposed index before writing. Verify unique IDs, four cells per
 row, valid status values, and valid focus and dependency references.
 Reject self-dependencies and cycles. Check that the optional context link
 resolves to `docs/PROJECT.md`. For each linked problem, verify the path
-from the repository root and match its filename, heading, and row.
+from the project root and match its filename, heading, and row.
 Flag existing unrelated issues separately.
 
 Withhold changes that would introduce inconsistencies. Apply only the
-necessary edits and leave already correct entries untouched. Inspect Git
-status and the final diff. If the index is untracked, compare its full text
-before and after the edit. Report changes, supporting evidence, checks, and
-any proposals awaiting approval.
+necessary edits and leave already correct entries untouched. Report the
+supporting evidence and any proposals awaiting approval.

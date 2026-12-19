@@ -14,13 +14,13 @@ belongs. Maintenance skills explain when and how to create, update,
 and verify records. [AGENTS.md](AGENTS.md) defines permissions and research
 standards.
 
-| Scope             | Research state                                       | Template                                      | Codex skill                                                                |
+| Scope             | Research state                                       | Template                                      | Maintenance skill                                                          |
 | ----------------- | ---------------------------------------------------- | --------------------------------------------- | -------------------------------------------------------------------------- |
 | Research index    | [ROADMAP.md](ROADMAP.md)                             | [Roadmap](templates/ROADMAP.md)               | [maintain-roadmap](.agents/skills/maintain-roadmap/SKILL.md)               |
 | Project context   | [docs/PROJECT.md](docs/PROJECT.md)                   | [Project](templates/PROJECT.md)               | [maintain-project](.agents/skills/maintain-project/SKILL.md)               |
 | Subproblem        | `docs/problems/<ID>.md`                              | [Problem](templates/PROBLEM.md)               | [maintain-problem](.agents/skills/maintain-problem/SKILL.md)               |
 | Research aspect   | `docs/problems/<ID>/A01.md`                          | [Aspect](templates/ASPECT.md)                 | [maintain-problem](.agents/skills/maintain-problem/SKILL.md)               |
-| Reusable software | [docs/IMPLEMENTATION.md](docs/IMPLEMENTATION.md)     | [Implementation](templates/IMPLEMENTATION.md) | [maintain-implementation](.agents/skills/maintain-implementation/SKILL.md) |
+| Reusable software | `docs/IMPLEMENTATION.md`                             | [Implementation](templates/IMPLEMENTATION.md) | [maintain-implementation](.agents/skills/maintain-implementation/SKILL.md) |
 
 The roadmap records priorities, status, and dependencies between subproblems.
 Updates elsewhere leave it unchanged unless explicitly requested. Problems
@@ -46,8 +46,10 @@ Read and follow these instructions to initialize a new research project here.
 https://raw.githubusercontent.com/EE-yang/Harness/main/docs/INITIALIZATION.md
 ```
 
-The [initialization instructions](docs/INITIALIZATION.md) leave unknown
-values as `TBD` in `ROADMAP.md` and `docs/PROJECT.md` for you to fill in later.
+The [initialization instructions](docs/INITIALIZATION.md) set up a README,
+project instructions, templates, Markdown skill guides, `ROADMAP.md`, and
+`docs/PROJECT.md`. Unknown questions or objectives stay `TBD`. Ask for a
+local copy of the tutorial and figures or client integrations if useful.
 
 ## Upgrading an existing research project
 
@@ -63,21 +65,23 @@ The [migration instructions](docs/MIGRATION.md) tell the agent to back up
 affected files and preserve your research records, code, and data. Review
 the changes and any issues the agent reports.
 
-Both prompts use the [`main` branch on GitHub](https://github.com/EE-yang/Harness/tree/main).
-To use a local copy instead, replace the URL with the path to the matching
-file in `docs/` and include the Harness root directory in your message.
+Both examples use the [official main branch](https://github.com/EE-yang/Harness/tree/main).
+To use a fork, tag, commit, or local copy, point the prompt at its guide
+in `docs/`. An explicit source and revision take precedence. Otherwise
+the agent uses the guide's own source and revision throughout.
 
 ## Development environment
 
-The Markdown workflow requires no specific runtime or additional packages.
-If your project includes code, document its runtime, dependencies, setup
-steps, and commands for running code and tests in the project README
-or link to an existing setup guide.
+Harness requires no Git setup, language runtime, or additional packages.
+For projects with code, document the runtime, dependencies, setup, and
+commands for running code and tests in the README or a linked guide.
+Keep the project's layout. For a new project, `libs/`, `scripts/`, and
+`results/` are possible homes for reusable code, entry points, and outputs.
 
 ## Using the workflow
 
-Open the repository root in Codex or follow the linked templates and skills
-manually.
+The examples use Codex's `$skill-name` syntax. Use your client's equivalent
+or follow the linked Markdown guides directly.
 
 You can use [`$grill-me`](.agents/skills/grill-me/SKILL.md) to explore an
 idea before assigning a problem ID. It runs only on explicit request.
@@ -111,17 +115,19 @@ For focused changes, use the relevant maintenance skill directly.
    `$maintain-project Review the new evidence about H01. Identify affected claims and checks without editing files.`
 7. **Review the roadmap.** `$maintain-roadmap Check title links and dependencies. Propose edits only.`
 
-Before writing code, check the software index and relevant source files.
-The index starts empty. Use `$maintain-implementation` to discover or
-register reusable entry points and `$maintain-problem` to explain their
-role under **Related implementation** in a problem or aspect.
+Create `docs/problems/` with the first problem document. Before writing
+code, check the relevant sources and the software index if present.
+Use `$maintain-implementation` to create the index with the first reusable
+entry. Use `$maintain-problem` to explain how code supports a study.
 
-Keep experiment notes in `docs/` and research outputs in `results/` as needed.
+Link findings to the supporting record. For results stored elsewhere,
+include a stable identifier, version, and instructions for authorized access.
 
 ## Independent review
 
-In a trusted Codex project, ask for either reviewer by name or let the main
-agent choose one when a decision warrants a second look.
+If your client supports independent review, you can enable these optional
+Codex reviewers or use equivalent roles. Otherwise ask the agent to check
+the work directly and identify which checks it performed itself.
 
 - [scientific-reviewer](.codex/agents/scientific-reviewer.toml) checks
   derivations, numerical methods, implementation, and tests.

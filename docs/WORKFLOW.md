@@ -38,9 +38,9 @@ below show how this works.
 Describe what you did, the evidence you have, and any next steps you agreed
 on. See [how to record a failed check](#update-related-records-with-sync-research).
 
-Open the repository root in Codex and use `$` in chat to invoke a skill.
-When editing by hand, use the template to place the information, then
-follow the skill to check the affected records.
+The examples use Codex's `$` syntax. In other clients, use the local skill
+syntax or read the linked Markdown guides directly. When editing by hand,
+use the template to place the information and the skill to check it.
 
 | Research content                                         | Project file                                | Template                                         | Maintenance skill                                                                |
 | -------------------------------------------------------- | ------------------------------------------- | ------------------------------------------------ | -------------------------------------------------------------------------------- |
@@ -48,11 +48,12 @@ follow the skill to check the affected records.
 | Objective, system, shared definitions, and premises      | [docs/PROJECT.md](PROJECT.md)               | [Project](../templates/PROJECT.md)               | [`$maintain-project`](../.agents/skills/maintain-project/SKILL.md)               |
 | Subproblem methods, evaluation, findings, and evidence   | `docs/problems/<ID>.md`                     | [Problem](../templates/PROBLEM.md)               | [`$maintain-problem`](../.agents/skills/maintain-problem/SKILL.md)               |
 | Equations, steps, and validation for one aspect          | `docs/problems/<ID>/A01.md`                 | [Aspect](../templates/ASPECT.md)                 | [`$maintain-problem`](../.agents/skills/maintain-problem/SKILL.md)               |
-| Reusable computations, code entry points, and checks     | [docs/IMPLEMENTATION.md](IMPLEMENTATION.md) | [Implementation](../templates/IMPLEMENTATION.md) | [`$maintain-implementation`](../.agents/skills/maintain-implementation/SKILL.md) |
+| Reusable computations, code entry points, and checks     | `docs/IMPLEMENTATION.md`                    | [Implementation](../templates/IMPLEMENTATION.md) | [`$maintain-implementation`](../.agents/skills/maintain-implementation/SKILL.md) |
 
-To reproduce a figure, follow the evidence links in the problem document
-to the experiment notes in `docs/`, the script in `scripts/`, and the
-outputs in `results/`.
+To reproduce a figure, follow its evidence links to the experiment notes,
+code, and outputs in the project's own layout. For an external result,
+cite the versioned artifact or run ID and explain how an authorized reader
+can retrieve it. Keep credentials and private access links out of the notes.
 
 For a review only, say “Suggest specific edits and leave the files
 unchanged.” To update the roadmap, specify which row to change. Updating
@@ -474,11 +475,12 @@ existing entries.
 > derivations, evidence, and links. List ambiguous items first.
 
 The [migration rules](../.agents/skills/maintain-problem/SKILL.md#migrate-existing-records-when-requested)
-apply only when you ask for migration. Move each inline aspect from the
-parent into its own file. Sort old `Checkpoints` by scope. Put overall
-criteria in P01's `Evaluation` and local criteria in the relevant aspect's
-`Validation`. Preserve known outcomes under `Findings and evidence`.
-Check off actions only when the evidence confirms they took place.
+apply only when you ask for migration. In this example, move the inline
+aspects into their own files. If an old section such as `Checkpoints` mixes
+several kinds of evidence, sort them by meaning. Put overall criteria in
+P01's `Evaluation` and local criteria in the relevant aspect's `Validation`.
+Preserve outcomes under `Findings and evidence`. Check off actions only
+when the evidence confirms they took place.
 
 Keep open questions with the relevant subproblem or aspect. Move agreed
 actions, required inputs, and prerequisites into the relevant aspect's
@@ -588,10 +590,11 @@ new finding needs a separate citation.
 
 ## Reuse a calculation across subproblems
 
-The [implementation index](IMPLEMENTATION.md) groups reusable capabilities
-by purpose. It starts with a title. Add a category with the first entry.
-In this example, assume you build up code and tests for the grid error study
-in a practice copy. The paths below are illustrative.
+The optional software index groups reusable capabilities by purpose.
+Use the [index template](../templates/IMPLEMENTATION.md) to create it
+with the first reusable entry. In this example, assume you build up code
+and tests for the grid error study in a practice copy. The paths below
+are illustrative.
 
 ### 1. Try the calculation
 
@@ -603,9 +606,9 @@ research judgment, document its basis in the relevant aspect.
 
 ### 2. Define an interface when you need to reuse the calculation
 
-> We'll calculate observed orders repeatedly. Check the implementation index and
-> source code first. If nothing suitable exists, turn the P01/A01 algorithm into a
-> reusable function. Document the input conventions and test it with the
+> We'll calculate observed orders repeatedly. Check the source code and
+> any existing index first. If nothing suitable exists, turn the P01/A01
+> algorithm into a reusable function. Document the inputs and test it with the
 > analytical example above and with invalid error values.
 
 Suppose you now have `estimate_order` in `libs/convergence.py` and tests in
@@ -655,7 +658,7 @@ Here is an example for `docs/problems/P01/A01.md`.
 From `docs/problems/P01.md`, the same source file is at
 `../../libs/convergence.py`. P01 can link to the script that runs the whole
 study and leave the list of functions and tests in A01. To reproduce an
-earlier finding, use the code revision, uncommitted changes, parameters,
+earlier finding, use the code version, relevant local changes, parameters,
 and data versions in the original experiment record.
 
 ### 5. Reuse the function in another subproblem
@@ -692,20 +695,17 @@ scope separately and preserve the original evidence for P01.
 
 ## Request an independent review
 
-Open the trusted project root in a version of Codex that supports custom
-subagents. Name a reviewer directly or let the main agent choose based on
-the question. Routine plot inspection and axis adjustments rarely need a
-review. Key derivations and formal experimental designs merit an independent
-check. If an unexpected result raises questions about both the computation
-and its interpretation, ask both reviewers to assess it independently.
+Use independent reviewers when available. The examples use optional
+Codex roles in a trusted project. If your client lacks this feature,
+check the work directly and label this as self-review. Routine plot
+adjustments rarely need review. For unexpected results, consider both
+the computation and the interpretation.
 
 ### Check the equations and calculations
 
-Consider the P01/A01 teaching example. Give
-[`scientific-reviewer`](../.codex/agents/scientific-reviewer.toml) the
-definitions and inputs first. Where possible, let the reviewer derive the
-expected value independently before comparing it with the existing equation
-or code.
+For P01/A01, give `scientific-reviewer` the definitions and inputs first.
+Where possible, let the reviewer derive the expected value independently
+before comparing it with the existing equation or code.
 
 > Ask `scientific-reviewer` to derive the answer independently. At a fixed
 > tolerance, a uniform grid on the unit interval satisfies $h=1/N$, and two
@@ -720,9 +720,9 @@ and refinement ratio first. This example checks only one grid pair.
 
 ### Assess what the evidence supports
 
-For P01/A02, ask [`experiment-auditor`](../.codex/agents/experiment-auditor.toml)
-to review the experimental design or existing results. This exercise uses
-only the two sets of teaching data and the comparison conditions in C01.
+For P01/A02, ask `experiment-auditor` to review the experimental design
+or existing results. This exercise uses only the two sets of teaching data
+and the comparison conditions in C01.
 
 > Ask `experiment-auditor` to conduct an independent review using only the data
 > tables from Rounds 1 and 3 of this guide and C01. What conclusions do they
@@ -751,10 +751,10 @@ evidence in the relevant subproblem or aspect. Changes to research methods,
 documented conclusions, or subproblem status still require authorization
 under [AGENTS.md](../AGENTS.md).
 
-Both roles are configured for read-only work and explicitly prohibit edits.
-Some versions of Codex inherit filesystem permissions from the main session.
-To enforce read-only access in the sandbox, start a separate review session
-at the repository root before requesting the review.
+The optional Codex roles specify read-only work and prohibit edits.
+Some clients inherit filesystem permissions from the main session.
+In Codex CLI, you can enforce read-only access by starting a separate
+review session at the project root before requesting the review.
 
 ```sh
 codex --sandbox read-only --ask-for-approval never
@@ -765,7 +765,7 @@ codex --sandbox read-only --ask-for-approval never
 | Situation                                                     | Recommended action                                                                                                                                       |
 | ------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Change colors, adjust axes, or zoom in                        | Ask the agent directly. You can skip recording individual adjustments.                                                                                   |
-| A figure will support a research claim                        | Save the figure and record the command, parameters, input versions, code revision, environment, and output path. Cite this record alongside the finding. |
+| A figure will support a research claim                        | Save the figure. Record the command, parameters, input and code versions, local changes, environment, and output path. Cite the record with the finding. |
 | You have agreed on the next step and are stopping for the day | Record the pending action and required inputs in the aspect's `Implementation steps`.                                                                    |
 | You are trying a method                                       | Briefly describe the method, rationale, and scope of the trial under `Approach`.                                                                         |
 | You completed an action in an aspect                          | Check it off in `Implementation steps`. Preserve the result and evidence, including failed or inconclusive outcomes.                                     |

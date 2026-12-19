@@ -1,9 +1,9 @@
 # Implementation index template
 
-`docs/IMPLEMENTATION.md` groups reusable software by scientific purpose.
-Each capability has one row, even when several studies use it. The source
-and its docstrings define the interface, including arguments, units,
-assumptions, and limitations.
+The optional `docs/IMPLEMENTATION.md` index groups reusable software by
+scientific purpose. Each capability has one row, even when several studies
+use it. The source and interface documentation describe inputs, outputs,
+units, assumptions, and limitations.
 
 ## Core structure
 
