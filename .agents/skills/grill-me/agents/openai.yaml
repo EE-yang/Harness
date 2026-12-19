@@ -1,0 +1,7 @@
+interface:
+  display_name: "Grill Me"
+  short_description: "Clarify a research question and identify the next check"
+  default_prompt: "Use $grill-me to challenge my assumptions and help me find the next useful research step."
+
+policy:
+  allow_implicit_invocation: false

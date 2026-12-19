@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="390" viewBox="0 0 880 390" role="img" aria-labelledby="title description">
+  <title id="title">Relative L2 error at two solver tolerances</title>
+  <desc id="description">In these synthetic teaching data, the curves coincide at the first two points and then diverge. At both N = 256 and N = 512, the error is 0.001 for tolerance 1e-3 and 0.0001 for tolerance 1e-4.</desc>
+  <style>
+    text { font: 16px "Noto Sans", Arial, sans-serif; fill: #334155 }
+    .heading { font-size: 20px; font-weight: 600; fill: #162b40 }
+    .blue { fill: #005f87 }
+    .orange { fill: #a94014 }
+    .series { fill: none; stroke-width: 3; stroke-linejoin: round }
+  </style>
+  <rect width="880" height="390" rx="12" fill="#fff"/>
+  <text x="30" y="37" class="heading">Relative L2 error</text>
+  <text x="850" y="37" text-anchor="end">Synthetic teaching data · Log–log scale</text>
+  <path d="M88 95H704 M88 195H704 M88 295H704 M104 62V312 M220 62V312 M336 62V312 M452 62V312 M568 62V312 M684 62V312" fill="none" stroke="#dbe3ea"/>
+  <path d="M88 62V312H704" fill="none" stroke="#68798a"/>
+  <g text-anchor="end">
+    <text x="77" y="101">0.01</text>
+    <text x="77" y="201">0.001</text>
+    <text x="77" y="301">0.0001</text>
+  </g>
+  <g text-anchor="middle">
+    <text x="104" y="338">16</text>
+    <text x="220" y="338">32</text>
+    <text x="336" y="338">64</text>
+    <text x="452" y="338">128</text>
+    <text x="568" y="338">256</text>
+    <text x="684" y="338">512</text>
+    <text x="396" y="372">Number of grid intervals (N)</text>
+  </g>
+  <!-- x = 104 + 116 log2(N / 16), y = 95 - 100 log10(error / 0.01) -->
+  <polyline class="series" stroke="#005f87" points="104,74.59 220,134.79 336,187.08 452,195 568,195 684,195"/>
+  <polyline class="series" stroke="#bd4b1b" stroke-dasharray="8 6" points="104,74.59 220,134.79 336,195 452,255.21 568,295 684,295"/>
+  <g fill="#fff" stroke="#005f87" stroke-width="2.5">
+    <circle cx="104" cy="74.59" r="7"/>
+    <circle cx="220" cy="134.79" r="7"/>
+    <circle cx="336" cy="187.08" r="6"/>
+    <circle cx="452" cy="195" r="6"/>
+    <circle cx="568" cy="195" r="6"/>
+    <circle cx="684" cy="195" r="6"/>
+  </g>
+  <g fill="#bd4b1b">
+    <rect x="100" y="70.59" width="8" height="8"/>
+    <rect x="216" y="130.79" width="8" height="8"/>
+    <rect x="332" y="191" width="8" height="8"/>
+    <rect x="448" y="251.21" width="8" height="8"/>
+    <rect x="564" y="291" width="8" height="8"/>
+    <rect x="680" y="291" width="8" height="8"/>
+  </g>
+  <text x="719" y="201" class="blue">Tolerance 1e-3</text>
+  <text x="719" y="301" class="orange">Tolerance 1e-4</text>
+</svg>
